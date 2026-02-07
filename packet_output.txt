@@ -1,0 +1,169 @@
+Packet 1
+dest_addr =    15
+payload =  -278022423
+error_flag = 1
+-----------------------------------------
+Packet 2
+dest_addr =     1
+payload =  1233457368
+error_flag = 0
+-----------------------------------------
+Packet 3
+dest_addr =    11
+payload =    -8777442
+error_flag = 0
+-----------------------------------------
+Packet 4
+dest_addr =     3
+payload =   735685447
+error_flag = 1
+-----------------------------------------
+Packet 5
+dest_addr =     0
+payload =   807738350
+error_flag = 1
+-----------------------------------------
+Packet 6
+dest_addr =    15
+payload = -1568137224
+error_flag = 0
+-----------------------------------------
+Packet 7
+dest_addr =    12
+payload = -1136619957
+error_flag = 1
+-----------------------------------------
+Packet 8
+dest_addr =    15
+payload = -2024677805
+error_flag = 0
+-----------------------------------------
+Packet 9
+dest_addr =     0
+payload = -1796810707
+error_flag = 1
+-----------------------------------------
+Packet 10
+dest_addr =     0
+payload = -1526615795
+error_flag = 1
+-----------------------------------------
+Packet 11
+dest_addr =    10
+payload =  -870087083
+error_flag = 1
+-----------------------------------------
+Packet 12
+dest_addr =    10
+payload =  1262339721
+error_flag = 1
+-----------------------------------------
+Packet 13
+dest_addr =     7
+payload = -1564157881
+error_flag = 1
+-----------------------------------------
+Packet 14
+dest_addr =     9
+payload =  1524359237
+error_flag = 0
+-----------------------------------------
+Packet 15
+dest_addr =    15
+payload =   766827991
+error_flag = 0
+-----------------------------------------
+Packet 16
+dest_addr =     4
+payload =   436889450
+error_flag = 1
+-----------------------------------------
+Packet 17
+dest_addr =     9
+payload =  -214239267
+error_flag = 1
+-----------------------------------------
+Packet 18
+dest_addr =    13
+payload =  1760472762
+error_flag = 1
+-----------------------------------------
+Packet 19
+dest_addr =     9
+payload =   583875127
+error_flag = 1
+-----------------------------------------
+Packet 20
+dest_addr =     7
+payload =   575263910
+error_flag = 1
+-----------------------------------------
+pq[0].dest_addr =15 and pq[5].dest_addr =15 removing index 5
+pq[0].dest_addr =15 and pq[6].dest_addr =15 removing index 6
+pq[0].dest_addr =15 and pq[12].dest_addr =15 removing index 12
+pq[4].dest_addr =0 and pq[6].dest_addr =0 removing index 6
+pq[7].dest_addr =10 and pq[8].dest_addr =10 removing index 8
+pq[8].dest_addr =7 and pq[14].dest_addr =7 removing index 14
+pq[9].dest_addr =9 and pq[11].dest_addr =9 removing index 11
+pq[9].dest_addr =9 and pq[12].dest_addr =9 removing index 12
+After removing duplicate dest_addr packets:
+Packet 1
+dest_addr =    15
+payload =  -278022423
+error_flag = 1
+-----------------------------------------
+Packet 2
+dest_addr =     1
+payload =  1233457368
+error_flag = 0
+-----------------------------------------
+Packet 3
+dest_addr =    11
+payload =    -8777442
+error_flag = 0
+-----------------------------------------
+Packet 4
+dest_addr =     3
+payload =   735685447
+error_flag = 1
+-----------------------------------------
+Packet 5
+dest_addr =     0
+payload =   807738350
+error_flag = 1
+-----------------------------------------
+Packet 6
+dest_addr =    12
+payload = -1136619957
+error_flag = 1
+-----------------------------------------
+Packet 7
+dest_addr =     0
+payload = -1526615795
+error_flag = 1
+-----------------------------------------
+Packet 8
+dest_addr =    10
+payload =  -870087083
+error_flag = 1
+-----------------------------------------
+Packet 9
+dest_addr =     7
+payload = -1564157881
+error_flag = 1
+-----------------------------------------
+Packet 10
+dest_addr =     9
+payload =  1524359237
+error_flag = 0
+-----------------------------------------
+Packet 11
+dest_addr =     4
+payload =   436889450
+error_flag = 1
+-----------------------------------------
+Packet 12
+dest_addr =    13
+payload =  1760472762
+error_flag = 1
+-----------------------------------------
